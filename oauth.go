@@ -37,6 +37,7 @@ func (s *Store) RegisterDefaultOAuthProviders() {
 	s.RegisterOAuthProvider(oauth.NewGoogle(nil))
 	s.RegisterOAuthProvider(oauth.NewMicrosoft(nil))
 	s.RegisterOAuthProvider(oauth.NewSpotify(nil))
+	s.RegisterOAuthProvider(oauth.NewEpic())
 }
 
 // refreshOAuthCredential refreshes an OAuth credential using the registered
