@@ -10,7 +10,7 @@ Environment=AUTHSTORE_CALLBACK_URL=https://kayushkin.com/api/authstore/callback
 Environment=HOME=/home/kayushkincom
 Environment=PATH=/home/kayushkincom/.local/share/mise/shims:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 WorkingDirectory=/home/kayushkincom/repos/auth-store
-Restart=on-failure
+Restart=always
 RestartSec=5
 
 [Install]
